@@ -23,7 +23,25 @@ The program defines a class `Demo` with:
 ## Program
 Add code Here
 
+```
+class Demo:
+    def __init__(self):
+        self.status = "Alive"
+        print(self.status)
+
+    def __del__(self):
+        # runs when object is deleted or garbage collected
+        print("Object is being destroyed")
+
+
+obj = Demo()
+del obj
+```
+
 ## 🧪 Output
 
-## Result
+<img width="402" height="105" alt="image" src="https://github.com/user-attachments/assets/6132b3fa-f943-4415-8eb7-7c2ea1a2aafe" />
 
+
+## Result
+Thus, a Python program implementing a destructor (__del__) alongside a constructor (__init__) in a Demo class and deleting the object using del was written, executed, and verified successfully.
